@@ -1,0 +1,62 @@
+{
+  "_note": "All borrowers, properties and figures are fictional. USD only. Dollar strings are parsed to integer cents by the same validation used by the API.",
+  "loans": [
+    {
+      "borrower_name": "Bayview Flats LLC",
+      "property_name": "Bayview Flats",
+      "property_type": "multifamily",
+      "balance": "3000000.00",
+      "property_value": "5200000.00",
+      "min_dscr": "1.20",
+      "max_ltv": "75.00",
+      "maturity_date": "2029-06-30",
+      "reviews": [
+        {
+          "review_year": 2025,
+          "review_date": "2026-03-31",
+          "revenue": "560000.00",
+          "operating_expenses": "230000.00",
+          "debt_service": "250000.00",
+          "balance": "2950000.00",
+          "property_value": "5500000.00",
+          "appraisal_date": "2024-05-15",
+          "documents": { "financial_statements": "received", "rent_roll": "received", "appraisal": "received", "guarantor_pfs": "received" }
+        }
+      ]
+    },
+    {
+      "borrower_name": "Palmetto Retail Partners LP",
+      "property_name": "Palmetto Commons",
+      "property_type": "retail",
+      "balance": "4400000.00",
+      "property_value": "5600000.00",
+      "min_dscr": "1.25",
+      "max_ltv": "75.00",
+      "maturity_date": "2027-06-30",
+      "reviews": [
+        {
+          "review_year": 2025,
+          "review_date": "2026-04-15",
+          "revenue": "700000.00",
+          "operating_expenses": "330000.00",
+          "debt_service": "320000.00",
+          "balance": "4200000.00",
+          "property_value": "5000000.00",
+          "appraisal_date": "2023-01-10",
+          "documents": { "financial_statements": "received", "rent_roll": "missing", "appraisal": "received", "guarantor_pfs": "received" }
+        }
+      ]
+    },
+    {
+      "borrower_name": "Keystone Logistics Holdings LLC",
+      "property_name": "Keystone Distribution Center",
+      "property_type": "industrial",
+      "balance": "1500000.00",
+      "property_value": "3000000.00",
+      "min_dscr": "1.30",
+      "max_ltv": "70.00",
+      "maturity_date": "2031-03-15",
+      "reviews": []
+    }
+  ]
+}
